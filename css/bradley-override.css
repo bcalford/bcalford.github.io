@@ -230,8 +230,23 @@ section[id] {
   border-color: var(--bradley-paper);
 }
 
-.cert-note {
-  color: rgba(255, 255, 255, 0.76);
+.certifications-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.certification-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 180px;
+  padding: 1rem;
+  background: var(--bradley-paper);
+  border-radius: 4px;
+  box-shadow: 0 12px 28px rgba(11, 24, 39, 0.22);
 }
 
 #contact {
